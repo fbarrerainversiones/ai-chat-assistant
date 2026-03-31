@@ -1,0 +1,18 @@
+[Unit]
+Description=AI Chat Assistant API
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/ai-chat-assistant
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=chat-api
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

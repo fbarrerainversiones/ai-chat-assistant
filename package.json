@@ -1,0 +1,19 @@
+{
+  "name": "ai-chat-assistant",
+  "version": "1.0.0",
+  "description": "Production AI chat assistant powered by Google Gemini 2.5 Flash with dynamic prompt injection and session memory",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["ai", "chatbot", "gemini", "llm", "nodejs", "express"],
+  "author": "Francisco Barrera <fbarrera.inversiones@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  }
+}
