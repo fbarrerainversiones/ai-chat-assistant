@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.production
+node_modules/
+npm-debug.log*
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
